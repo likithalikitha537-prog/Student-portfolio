@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STUDENT PORTFOLIO</title>
+    <meta
+      name="description"
+      content="Student portfolio website with education, skills, projects, and contact information."
+    />
+    <meta property="og:title" content="STUDENT PORTFOLIO" />
+    <meta
+      property="og:description"
+      content="Student portfolio website with skills, education, and projects."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scrollProgressBar"></span>
+    </div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="logo">SP.</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a class="resume-link" href="#contact">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-grid">
+          <div>
+            <p class="tag">Computer Science Student</p>
+            <h1>
+              STUDENT
+              <span>PORTFOLIO</span>
+            </h1>
+            <p class="lead">
+              I am a college student passionate about software development and
+              solving campus-focused problems through technology. I enjoy
+              turning ideas into user-friendly products and continuously
+              improving my skills through projects and hackathons.
+            </p>
+            <div class="hero-highlights">
+              <span>Bangalore, India</span>
+              <span>Kristu Jayanti University</span>
+              <span>CGPA 8.5</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-solid" href="#projects">View Projects</a>
+              <a class="btn btn-ghost" href="#contact"
+                >Resume On Request</a
+              >
+            </div>
+          </div>
+          <aside class="profile-card reveal">
+            <img src="assets/likitha-profile.jpeg" alt="Portrait of Likitha" />
+            <h3>Likitha</h3>
+            <p>Student based in Bangalore.</p>
+            <div class="badge-row">
+              <span>Open to Internships</span>
+            </div>
+          </aside>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong>8.5</strong>
+            <span>Current CGPA</span>
+          </div>
+          <div class="stat">
+            <strong>2025-2028</strong>
+            <span>Academic Years</span>
+          </div>
+          <div class="stat">
+            <strong>Bangalore</strong>
+            <span>Current Location</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <h2>About Me</h2>
+        <p>
+          I am a college student passionate about software development and
+          solving campus-focused problems through technology. I enjoy turning
+          ideas into user-friendly products and continuously improving my skills
+          through projects and hackathons.
+        </p>
+      </section>
+
+      <section id="education" class="container section">
+        <h2>Education & Highlights</h2>
+        <div class="split-grid">
+          <article class="info-card reveal">
+            <h3>Bachelor's in Computer Science</h3>
+            <p class="meta">Kristu Jayanti University | 2025 - 2028</p>
+            <p>
+              Current CGPA: 8.5/10. Building a strong foundation in computer
+              science while learning practical web development skills.
+            </p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Achievements</h3>
+            <ul class="clean-list">
+              <li>Maintaining a CGPA of 8.5.</li>
+              <li>Focused on software development and campus problem solving.</li>
+              <li>Actively improving through projects and hackathons.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section">
+        <h2>Academic Journey</h2>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-year">2025</span>
+            <div>
+              <h3>Started Bachelor's in Computer Science</h3>
+              <p>
+                Began my academic journey at Kristu Jayanti University with a
+                focus on programming, problem solving, and web development.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-year">2026</span>
+            <div>
+              <h3>Building Skills Through Practice</h3>
+              <p>
+                Strengthening my understanding of HTML, CSS, Java, MongoDB, and
+                SQL through projects, coursework, and self-learning.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-year">Next</span>
+            <div>
+              <h3>Preparing Real-World Projects</h3>
+              <p>
+                Working toward publishing stronger portfolio projects and
+                gaining hands-on experience through internships and teamwork.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="container section">
+        <h2>Skills</h2>
+        <div class="chips">
+          <span>CSS</span>
+          <span>Java</span>
+          <span>HTML</span>
+          <span>MongoDB</span>
+          <span>SQL</span>
+        </div>
+      </section>
+
+      <section class="container section">
+        <h2>Currently Learning</h2>
+        <div class="learning-grid">
+          <article class="learning-card reveal">
+            <h3>Frontend Development</h3>
+            <p>
+              Strengthening my ability to build responsive websites with clean
+              layouts, better structure, and user-friendly design.
+            </p>
+          </article>
+          <article class="learning-card reveal">
+            <h3>Database Concepts</h3>
+            <p>
+              Improving my understanding of data storage, querying, and backend
+              fundamentals using MongoDB and SQL.
+            </p>
+          </article>
+          <article class="learning-card reveal">
+            <h3>Project Building</h3>
+            <p>
+              Practicing by creating student-focused projects that help me apply
+              my technical knowledge in real scenarios.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="container section">
+        <h2>Focus Areas</h2>
+        <div class="split-grid">
+          <article class="info-card reveal">
+            <h3>Software Development</h3>
+            <p class="meta">Current Learning Focus</p>
+            <p>
+              Exploring how to build useful software solutions and improve user
+              experiences through clean and practical web applications.
+            </p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Hackathons & Projects</h3>
+            <p class="meta">Hands-on Practice</p>
+            <p>
+              Using projects and hackathons to strengthen problem solving,
+              technical thinking, and real-world development skills.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="container section">
+        <h2>Learning Goals</h2>
+        <div class="split-grid">
+          <article class="info-card reveal">
+            <h3>Web Development</h3>
+            <p class="meta">Ongoing</p>
+            <p>
+              Continuously improving frontend and backend skills to build
+              responsive and useful student-focused applications.
+            </p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Database Skills</h3>
+            <p class="meta">Ongoing</p>
+            <p>
+              Building confidence with databases and structured data using
+              MongoDB and SQL for future full-stack projects.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="container section">
+        <h2>Featured Projects</h2>
+        <p class="section-intro">
+          This section highlights the projects I am building and preparing to
+          publish as part of my student portfolio.
+        </p>
+        <p class="project-note">
+          Real GitHub and live demo links will be added here as my projects are
+          completed and published.
+        </p>
+        <div id="projectFilters" class="project-filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="web">Web</button>
+          <button class="filter" data-filter="fullstack">Full-Stack</button>
+        </div>
+        <div id="projectGrid" class="project-grid"></div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <p>
+          Open to learning opportunities, collaborations, and student project work.
+          Reach me at
+          <a href="mailto:likithalikitha527@gmail.com">likithalikitha527@gmail.com</a>
+        </p>
+        <div class="contact-pills">
+          <span>Email: likithalikitha527@gmail.com</span>
+          <span>Location: Bangalore</span>
+          <span>Student: Computer Science</span>
+        </div>
+        <p class="resume-note">Resume available on request.</p>
+        <div class="social">
+          <a href="https://github.com/likithalikitha537-prog/Student-portfolio" target="_blank" rel="noreferrer">GitHub Repository</a>
+          <span>LinkedIn link to be added</span>
+        </div>
+        <form class="contact-form" action="mailto:likithalikitha527@gmail.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="btn btn-solid" type="submit">Send Message</button>
+        </form>
+        <small>&copy; <span id="year"></span> STUDENT PORTFOLIO. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <button id="toTop" class="to-top" aria-label="Back to top">Top</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

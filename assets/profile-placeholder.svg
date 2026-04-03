@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-label="Profile placeholder">
+  <rect width="320" height="360" rx="28" fill="#f5f8ff" />
+  <circle cx="160" cy="122" r="62" fill="#d9e1f2" />
+  <path
+    d="M78 298c13-49 47-78 82-78s69 29 82 78"
+    fill="#d9e1f2"
+    stroke="#d9e1f2"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+  <circle cx="160" cy="122" r="46" fill="#0a84ff" opacity="0.16" />
+  <path
+    d="M92 42h136"
+    stroke="#0a84ff"
+    stroke-width="12"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+</svg>
