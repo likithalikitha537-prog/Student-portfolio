@@ -250,6 +250,7 @@
 
       <section id="projects" class="container section">
         <h2>Featured Projects</h2>
+        <p id="backendStatus" class="backend-status">Backend status: Checking...</p>
         <p class="section-intro">
           This section highlights the projects I am building and preparing to
           publish as part of my student portfolio.
@@ -283,14 +284,16 @@
         <p class="resume-note">Resume available on request.</p>
         <div class="social">
           <a href="https://github.com/likithalikitha537-prog/Student-portfolio" target="_blank" rel="noreferrer">GitHub Repository</a>
+          <a href="/admin.html">Admin Dashboard</a>
           <span>LinkedIn link to be added</span>
         </div>
-        <form class="contact-form" action="mailto:likithalikitha527@gmail.com" method="post" enctype="text/plain">
+        <form class="contact-form">
           <input type="text" name="name" placeholder="Your Name" required />
           <input type="email" name="email" placeholder="Your Email" required />
           <textarea name="message" rows="4" placeholder="Write your message..." required></textarea>
           <button class="btn btn-solid" type="submit">Send Message</button>
         </form>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
         <small>&copy; <span id="year"></span> STUDENT PORTFOLIO. All rights reserved.</small>
       </div>
     </footer>

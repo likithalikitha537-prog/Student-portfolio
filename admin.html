@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Admin</title>
+    <meta name="description" content="Admin panel to view contact messages." />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <main class="admin-wrap">
+      <header class="admin-header">
+        <h1>Contact Messages</h1>
+        <p>Messages submitted from your portfolio contact form.</p>
+        <div class="header-actions">
+          <button id="refreshBtn" type="button">Refresh</button>
+          <a href="/">Back to Portfolio</a>
+        </div>
+      </header>
+
+      <p id="adminStatus" class="admin-status" aria-live="polite">Loading messages...</p>
+
+      <section class="table-shell">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Message</th>
+              <th>Received</th>
+            </tr>
+          </thead>
+          <tbody id="messageTableBody"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

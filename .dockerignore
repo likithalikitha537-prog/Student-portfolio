@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.chrome-temp
+coverage
+data/messages.json

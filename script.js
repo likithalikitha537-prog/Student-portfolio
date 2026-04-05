@@ -1,4 +1,4 @@
-const projects = [
+const fallbackProjects = [
   {
     title: "Student Result Management System",
     description:
@@ -31,8 +31,11 @@ const projects = [
   }
 ];
 
+let projects = [...fallbackProjects];
+
 const projectGrid = document.getElementById("projectGrid");
 const filterButtons = Array.from(document.querySelectorAll(".filter"));
+const backendStatus = document.getElementById("backendStatus");
 
 const renderProjects = (filter = "all") => {
   if (!projectGrid) return;
@@ -86,7 +89,36 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-renderProjects();
+
+const loadProjects = async () => {
+  try {
+    const response = await fetch("/api/projects");
+    if (!response.ok) {
+      throw new Error("Could not fetch projects from backend.");
+    }
+    const apiProjects = await response.json();
+    if (Array.isArray(apiProjects) && apiProjects.length > 0) {
+      projects = apiProjects;
+    }
+    if (backendStatus) {
+      backendStatus.textContent = "Backend status: Connected";
+      backendStatus.classList.add("online");
+      backendStatus.classList.remove("offline");
+    }
+  } catch (error) {
+    console.error(error);
+    projects = [...fallbackProjects];
+    if (backendStatus) {
+      backendStatus.textContent = "Backend status: Offline (using local data)";
+      backendStatus.classList.add("offline");
+      backendStatus.classList.remove("online");
+    }
+  } finally {
+    renderProjects();
+  }
+};
+
+loadProjects();
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -172,3 +204,63 @@ setActiveLink();
 updateScrollProgress();
 window.addEventListener("scroll", setActiveLink);
 window.addEventListener("scroll", updateScrollProgress);
+
+const contactForm = document.querySelector(".contact-form");
+const formStatus = document.getElementById("formStatus");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const payload = {
+      name: String(formData.get("name") || "").trim(),
+      email: String(formData.get("email") || "").trim(),
+      message: String(formData.get("message") || "").trim()
+    };
+
+    const submitButton = contactForm.querySelector("button[type='submit']");
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+    }
+
+    if (formStatus) {
+      formStatus.textContent = "";
+    }
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
+
+      const result = await response.json();
+      if (!response.ok) {
+        throw new Error(result.error || "Could not send message.");
+      }
+
+      contactForm.reset();
+      if (formStatus) {
+        formStatus.textContent = "Message sent successfully.";
+        formStatus.classList.add("success");
+        formStatus.classList.remove("error");
+      }
+    } catch (error) {
+      console.error(error);
+      if (formStatus) {
+        formStatus.textContent = error.message || "Failed to send message.";
+        formStatus.classList.add("error");
+        formStatus.classList.remove("success");
+      }
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send Message";
+      }
+    }
+  });
+}

@@ -3,3 +3,8 @@
 Thumbs.db
 .vscode/
 .idea/
+node_modules/
+.chrome-temp/
+data/messages.json
+.env
+coverage/

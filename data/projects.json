@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Student Result Management System",
+    "description": "A student-focused project for managing academic results, viewing marks, and organizing subject-wise records in a simple and structured interface.",
+    "stack": "HTML, CSS, Java, SQL",
+    "demo": "#",
+    "github": "#",
+    "category": "web",
+    "status": "In Progress"
+  },
+  {
+    "title": "College Library Management System",
+    "description": "A database-oriented project to manage book records, issue details, return tracking, and student information in an organized system.",
+    "stack": "Java, SQL, HTML, CSS",
+    "demo": "#",
+    "github": "#",
+    "category": "fullstack",
+    "status": "Planned"
+  },
+  {
+    "title": "Hostel Complaint Management System",
+    "description": "A campus-focused project designed to help students register hostel complaints, track issue status, and improve communication in a simple system.",
+    "stack": "HTML, CSS, Java, MongoDB",
+    "demo": "#",
+    "github": "#",
+    "category": "web",
+    "status": "Coming Soon"
+  }
+]
